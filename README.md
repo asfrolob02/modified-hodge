@@ -3,6 +3,8 @@
 **Aleksandr Frolov** · Higher School of Modern Mathematics, Moscow Institute of Physics and Technology  
 [Read the paper (PDF, 85 pages)](<./Noncommutative Hodge theory via tangent structures and the Modified Hodge Conjecture.pdf>) · [Contact the author](mailto:asfrolov02@gmail.com)
 
+December 23, 2026
+
 On a smooth projective complex curve, every line bundle of degree zero has vanishing first Chern class in singular cohomology. Its integral Deligne class, however, determines the line bundle. Can a K-theory built from analytic coefficients recover this information?
 
 This manuscript presents a **proposed proof of the Clausen–Scholze modified Hodge conjecture**. It also studies how split tangent structures on linear categories recover features of classical Hodge theory, including polarizations and Lefschetz decompositions.
